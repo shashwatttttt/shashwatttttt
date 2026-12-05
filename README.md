@@ -276,8 +276,4 @@ Full-stack builds with hardened auth, APIs and deployments, so security ships wi
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1500&color=A78BFA&center=true&vCenter=true&width=700&height=30&lines=%22If+it+can+be+prompted%2C+it+can+be+attacked.+Test+it+first.%22" alt="quote" />
 
-Thanks for visiting! ⭐ Star my repos if you find them interesting.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:7c3aed,100:db2777&height=130&section=footer&animation=twinkling" width="100%" alt="footer" /> </div>
