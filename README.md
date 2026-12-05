@@ -177,16 +177,13 @@ Personal site built with React and Next.js.
 
 ## 📊 GitHub Analytics Dashboard
 
-<img src="https://github-readme-stats.vercel.app/api?username=shashwatttttt&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&include_all_commits=true&count_private=true" height="180" alt="stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashwatttttt&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" height="180" alt="top languages" />
+<img src="assets/stats.svg" width="780" alt="GitHub stats" />
+
+<img src="assets/languages.svg" width="780" alt="top languages" />
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=shashwatttttt&theme=tokyonight&hide_border=true&background=0d1117&ring=7c3aed&fire=f59e0b&currStreakLabel=a371f7" alt="streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shashwatttttt&theme=react-dark&hide_border=true&bg_color=0d1117&color=60a5fa&line=7c3aed&point=ffffff&area=true&area_color=7c3aed&custom_title=Contribution%20Graph" width="100%" alt="activity graph" />
 
 </div>
 
@@ -208,10 +205,6 @@ Personal site built with React and Next.js.
 <div align="center">
 
 ## 🏆 Achievements & Milestones
-
-<img src="https://github-profile-trophy.vercel.app/?username=shashwatttttt&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=12" alt="trophies" />
-
-<br/><br/>
 
 <img src="https://img.shields.io/badge/CompTIA-PenTest%2B%20(2025)-C8202F?style=for-the-badge&logo=comptia&logoColor=white" alt="PenTest+"/>
 <img src="https://img.shields.io/badge/TCM%20Security-Practical%20Security%20Engineer%20(2025)-0f172a?style=for-the-badge" alt="PSE"/>
@@ -273,7 +266,4 @@ Full-stack builds with hardened auth, APIs and deployments, so security ships wi
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:7c3aed,100:db2777&height=130&section=footer&animation=twinkling" width="100%" alt="footer" />
 
 </div>
-
-<br/><br/>
-
 
