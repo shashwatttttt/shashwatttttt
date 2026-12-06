@@ -255,7 +255,7 @@ Full-stack builds with hardened auth, APIs and deployments, so security ships wi
 <a href="https://www.linkedin.com/in/shashwatt-tiwari"><img src="https://skillicons.dev/icons?i=linkedin" height="44" alt="LinkedIn"/></a>&nbsp;&nbsp;
 <a href="mailto:tshashwat568@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="44" alt="Email"/></a>&nbsp;&nbsp;
 <a href="https://x.com/YOUR-HANDLE"><img src="https://skillicons.dev/icons?i=twitter" height="44" alt="X"/></a>&nbsp;&nbsp;
-<a href="https://shashwat-dev-portfolio.vercel.app"><img src="https://skillicons.dev/icons?i=vercel" height="44" alt="Portfolio"/></a>
+<a href="https://shashwat-os-git-main-shashwat-tiwaris-projects-fd849670.vercel.app/"><img src="https://skillicons.dev/icons?i=vercel" height="44" alt="Portfolio"/></a>
 
 <br/><br/>
 
