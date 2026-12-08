@@ -51,7 +51,7 @@ class Developer {
 - 🧪 **Hands-on Lab:** Local LLM red-teaming lab on Ollama: prompt injection, jailbreaks, data leakage, insecure tool use
 - 💡 **Core Strengths:** Application security, pentesting, secure API design, full-stack engineering
 - 🦀 **Learning:** Rust, agent security, system design
-- 🎓 **Studying:** BS in AI & ML at IIT Madras
+
 - 🎯 **Goal:** Make AI systems safe to ship by finding the flaws before attackers do
 
 <img src="assets/divider.svg" width="100%" alt="" />
