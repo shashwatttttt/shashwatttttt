@@ -24,7 +24,7 @@
 
 <div align="center">
 
-## 🎯 About Me
+## 🎯 About Me I'm invinsible 
 
 <img src="assets/terminal.svg" width="780" alt="terminal: whoami" />
 
