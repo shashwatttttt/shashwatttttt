@@ -30,7 +30,7 @@
 
 </div>
 
-```js
+``` js
 class Developer {
 
   constructor() {
