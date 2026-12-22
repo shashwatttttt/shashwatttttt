@@ -175,7 +175,7 @@ Personal site built with React and Next.js.
 
 <div align="center">
 
-## 📊 GitHub Analytics Dash
+## 📊 GitHub Analytics Dashboard
 
 <img src="assets/stats.svg" width="780" alt="GitHub stats" />
 
