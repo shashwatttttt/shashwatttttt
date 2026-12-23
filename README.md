@@ -47,7 +47,7 @@ class Developer {
 }
 ```
 
-- 🛡️ **Current Focus:** Securing LLM applications, agents and AI-powered products
+- 🛡️ **Current Focus:** Securing LLM applications, agents, and AI-powered products
 - 🧪 **Hands-on Lab:** Local LLM red-teaming lab on Ollama: prompt injection, jailbreaks, data leakage, insecure tool use
 - 💡 **Core Strengths:** Application security, pentesting, secure API design, full-stack engineering
 - 🦀 **Learning:** Rust, agent security, system design
@@ -112,7 +112,7 @@ Local red-teaming lab on **Ollama**, built as a 13-module path for attacking and
 </td>
 <td width="50%" valign="top" align="center">
 
-### 🏹 [XploitArena](https://xploitarena.ai)
+### 🏹 [XploitArena](https://xploitarena.com)
 Crowdsourced security platform for **bug bounty, VDP, private pentests and CTFs**. Researcher, company and admin portals with bounty payouts.
 
 **Highlights:** JWT + refresh auth · Payments · Triage console with CVSS 3.1 calculator · Async jobs · 20+ API endpoints
@@ -158,7 +158,7 @@ Toolkit for mobile security assessment workflows.
 </td>
 <td width="50%" valign="top" align="center">
 
-### 🌐 [Developer Portfolio](https://shashwat-dev-portfolio.vercel.app)
+### 🌐 [Developer Portfolio](https://shashwat-dev.vercel.app/)
 Personal site built with React and Next.js.
 
 **Tech:** React · Next.js · Vercel
@@ -255,7 +255,7 @@ Full-stack builds with hardened auth, APIs and deployments, so security ships wi
 <a href="https://www.linkedin.com/in/shashwatt-tiwari"><img src="https://skillicons.dev/icons?i=linkedin" height="44" alt="LinkedIn"/></a>&nbsp;&nbsp;
 <a href="mailto:tshashwat568@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="44" alt="Email"/></a>&nbsp;&nbsp;
 <a href="https://x.com/_Shashwattttttt"><img src="https://skillicons.dev/icons?i=twitter" height="44" alt="X"/></a>&nbsp;&nbsp;
-<a href="https://shashwat-os-git-main-shashwat-tiwaris-projects-fd849670.vercel.app/"><img src="https://skillicons.dev/icons?i=vercel" height="44" alt="Portfolio"/></a>
+<a href="https://shashwat-dev.vercel.app/"><img src="https://skillicons.dev/icons?i=vercel" height="44" alt="Portfolio"/></a>
 
 <br/><br/>
 
