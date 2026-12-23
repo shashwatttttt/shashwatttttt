@@ -7,7 +7,7 @@
 </a>
 
 <p>
-  <a href="https://shashwat-os-git-main-shashwat-tiwaris-projects-fd849670.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-3b82f6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://shashwat-dev.vercel.app//"><img src="https://img.shields.io/badge/PORTFOLIO-3b82f6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/shashwatt-tiwari"><img src="https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/shashwatttttt"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="mailto:tshashwat568@gmail.com"><img src="https://img.shields.io/badge/EMAIL-d14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
