@@ -119,7 +119,7 @@ Crowdsourced security platform for **bug bounty, VDP, private pentests and CTFs*
 
 **Tech:** React 19 · Vite · NestJS · Prisma · BullMQ · Redis · Firebase
 
-<a href="https://xploitarena.ai"><img src="https://img.shields.io/badge/%F0%9F%8C%90-LIVE%20DEMO-3b82f6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live"/></a>
+<a href="https://xploitarena.com"><img src="https://img.shields.io/badge/%F0%9F%8C%90-LIVE%20DEMO-3b82f6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live"/></a>
 
 </td>
 </tr>
