@@ -163,7 +163,7 @@ Personal site built with React and Next.js.
 
 **Tech:** React · Next.js · Vercel
 
-<a href="https://shashwat-dev-portfolio.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%8C%90-LIVE%20DEMO-3b82f6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live"/></a>
+<a href="https://shashwat-dev.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%8C%90-LIVE%20DEMO-3b82f6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live"/></a>
 
 </td>
 </tr>
