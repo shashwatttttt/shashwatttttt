@@ -113,7 +113,7 @@ Local red-teaming lab on **Ollama**, built as a 13-module path for attacking and
 <td width="50%" valign="top" align="center">
 
 ### 🏹 [XploitArena](https://xploitarena.com)
-Crowdsourced security platform for **bug bounty, VDP, private pentests and CTFs**. Researcher, company, and admin portals with bounty payouts.
+Crowdsourced security platform for **bug bounty, VDP, private pentests and CTFs**—researcher, company, and admin portals with bounty payouts.
 
 **Highlights:** JWT + refresh auth · Payments · Triage console with CVSS 3.1 calculator · Async jobs · 20+ API endpoints
 
