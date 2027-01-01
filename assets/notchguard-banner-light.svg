@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="NotchGuard — local-first token budget and approval guardrail for Claude Code and Codex">
+  <rect width="1200" height="360" fill="#f4f1e8"/>
+  <rect x="24" y="24" width="1152" height="312" rx="18" fill="none" stroke="#161513" stroke-width="3"/>
+  <g transform="translate(80 100) scale(1.25)">
+    <rect width="128" height="128" rx="28" fill="#e5482a"/>
+    <path d="M40 0h48v11a15 15 0 0 1-15 15H55a15 15 0 0 1-15-15V0Z" fill="#161513"/>
+    <path d="M64 36l32 13v21c0 20-14 34-32 41-18-7-32-21-32-41V49l32-13Z" fill="#161513"/>
+    <path d="m50 71 10 10 19-20" fill="none" stroke="#f4f1e8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="290" y="162" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-2.5" fill="#161513">NotchGuard</text>
+  <text x="292" y="214" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="600" fill="#2c2923">Local-first token budget &amp; approval guardrail</text>
+  <text x="292" y="250" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="600" fill="#2c2923">for Claude Code and Codex.</text>
+  <rect x="292" y="278" width="330" height="34" rx="17" fill="#e5482a"/>
+  <text x="457" y="301" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#161513">WINDOWS PRIVATE BETA</text>
+  <text x="642" y="301" font-family="Cascadia Mono, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.2" fill="#5f5a50">NO ACCOUNT · NO TELEMETRY</text>
+</svg>

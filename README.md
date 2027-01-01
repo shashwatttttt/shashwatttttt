@@ -24,6 +24,30 @@
 
 <div align="center">
 
+## 🛡️ Featured Project — NotchGuard
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/notchguard-banner-dark.svg" />
+  <img src="assets/notchguard-banner-light.svg" width="820" alt="NotchGuard — local-first token budget and approval guardrail for Claude Code and Codex" />
+</picture>
+
+**Stop the burn before the agent runs.** NotchGuard lives in an always-on notch
+at the top of your screen: real Claude Code usage windows, a waste audit that
+names your top token leaks, and fail-closed approval gates for risky tool calls
+— local-first, no account, no telemetry.
+
+<a href="https://github.com/shashwatttttt/notchguard-releases/releases/download/v0.1.0/NotchGuard_0.1.0_x64-setup.exe"><img src="https://img.shields.io/badge/Download-Windows%20v0.1.0-e5482a?style=for-the-badge&logo=windows&logoColor=white" alt="Download NotchGuard for Windows"/></a>
+<a href="https://github.com/shashwatttttt/notchguard-releases/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/Release-Notes%20%26%20SHA--256-161513?style=for-the-badge&logo=github&logoColor=white" alt="Release notes and checksums"/></a>
+<a href="https://x.com/hy_shashwat"><img src="https://img.shields.io/badge/Beta%20Updates-X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X updates"/></a>
+
+<sub>Windows 10/11 x64 · unsigned private beta (SmartScreen may warn) · verify the SHA-256 before running · closed source</sub>
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<div align="center">
+
 ## 🎯 About Me!
 
 <img src="assets/terminal.svg" width="780" alt="terminal: whoami" />
@@ -97,6 +121,23 @@ class Developer {
 ## 📌 Featured Projects
 
 <table>
+<tr>
+<td colspan="2" valign="top" align="center">
+
+<img src="assets/logo-mark.svg" width="56" alt="NotchGuard logo" />
+
+### 🛡️ NotchGuard — Windows private beta
+**Stop the burn before the agent runs.** Local-first token budget and approval guardrail for Claude Code and Codex: always-on notch, usage windows, waste audit, fail-closed approvals, and a hash-chained local audit log.
+
+**Tech:** Tauri 2 · Rust · Node.js · Vanilla JS
+
+<a href="https://github.com/shashwatttttt/notchguard-releases/releases/download/v0.1.0/NotchGuard_0.1.0_x64-setup.exe"><img src="https://img.shields.io/badge/Download-Windows%20v0.1.0-e5482a?style=for-the-badge&logo=windows&logoColor=white" alt="Download NotchGuard"/></a>
+<a href="https://x.com/hy_shashwat"><img src="https://img.shields.io/badge/Beta%20Updates-X-161513?style=for-the-badge&logo=x&logoColor=white" alt="X updates"/></a>
+
+<sub>Unsigned beta · verify SHA-256 · closed source</sub>
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top" align="center">
 
