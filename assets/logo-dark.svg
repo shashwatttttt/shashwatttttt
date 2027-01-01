@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 128" role="img" aria-label="NotchGuard">
-  <rect width="128" height="128" rx="28" fill="#E5482A"/>
-  <path d="M40 0h48v11a15 15 0 0 1-15 15H55a15 15 0 0 1-15-15V0Z" fill="#161513"/>
-  <path d="M64 36l32 13v21c0 20-14 34-32 41-18-7-32-21-32-41V49l32-13Z" fill="#161513"/>
-  <path d="m50 71 10 10 19-20" fill="none" stroke="#F4F1EA" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="154" y="87" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="74" font-weight="800" letter-spacing="-2.5" fill="#F4F1EA">NotchGuard</text>
-</svg>
